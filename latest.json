@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.0",
-  "notes": "支持每日检查更新、查看更新说明和恢复到上一版本。保留离线记录、四套球场主题和时长高亮。",
-  "proof": "25daed8411a8534efb02d6c10fb630fc465151838ff585b0a3193377edb489d135b3f2601f7c56851273e11aa9552453122c289d063b7019390e288522e54005",
-  "signature": "3cbf38b9f5486cc97da79680bf56ecd8dc420e3376d360e7762ee6130a4f364d3b480836776ced69492cc2f6ea4f572c05c1e772bdd781232effa8783c091205"
+  "version": "1.1.0",
+  "notes": "新增网球账本。可单独记消费，也可在记球时添加多笔费用，按人数 AA。支持按月份、分类查看花费和均价。旧费用归入未分类。小组件参数填 ledger 可查看账本。",
+  "proof": "4c2d95941754567aeb7f126825b1bc405a659c9732bc61de30ce3b141952f51bb1d0c26002e9eaa255139edafd4df9297f27f9be21e3d83f89b99c764e73a60a",
+  "signature": "ad42e3dd028dac488896de2a1136bcc8a01d5ae0e0cef8efbf70d286556eee963b4d4a30a0afafd8ccb88933b3b734329419b3dd951423f9c9426f48e99ff205"
 }
