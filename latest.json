@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.1.0",
-  "notes": "新增网球账本。可单独记消费，也可在记球时添加多笔费用，按人数 AA。支持按月份、分类查看花费和均价。旧费用归入未分类。小组件参数填 ledger 可查看账本。",
-  "proof": "4c2d95941754567aeb7f126825b1bc405a659c9732bc61de30ce3b141952f51bb1d0c26002e9eaa255139edafd4df9297f27f9be21e3d83f89b99c764e73a60a",
-  "signature": "ad42e3dd028dac488896de2a1136bcc8a01d5ae0e0cef8efbf70d286556eee963b4d4a30a0afafd8ccb88933b3b734329419b3dd951423f9c9426f48e99ff205"
+  "version": "1.1.1",
+  "notes": "网球账本打开就能看明细，向下翻时「记一笔」仍在上方。点球场图右下角的「消费统计」看趋势、分类和均价。记账时优先显示最近用过的分类，AA 人数和备注按需展开。",
+  "proof": "81abaaac2895e64aa7e028c9698dfd6afe8a57553236f12e42322021786b1fc57f053aa748e64cd5083ea0f717c1aba455eb7e7fdde042a8afb77aabd92e170f",
+  "signature": "8ae0e8cc5c4ba280cc21ca2d92e25449d06c722444f4584f4889969ce6617a35c0a6db65aea46b0f0a6ee1b944eaf226072a035a9fa2229d2863115a2c47670f"
 }
