@@ -5,8 +5,8 @@
 ## iPhone 安装
 
 1. 安装 [Scriptable](https://apps.apple.com/app/id1405459188)。
-2. 在 Safari 中[下载 Rally.scriptable](https://github.com/ccliujc/rally-tennis/raw/refs/heads/main/Rally.scriptable)。如果浏览器显示文本，长按链接选择「下载链接文件」。
-3. 从「文件」打开下载的文件，分享给 Scriptable 并导入。运行 Rally，点「记一场」即可使用。
+2. 在 Safari 中[下载 ZIP 安装包](https://github.com/ccliujc/rally-tennis/archive/refs/heads/main.zip)，到「文件」的下载目录轻点 ZIP 解压，打开 `rally-tennis-main` 文件夹。也可以尝试[直接下载脚本](https://github.com/ccliujc/rally-tennis/raw/refs/heads/main/Rally.scriptable)。
+3. 只需长按 `Rally.scriptable`，点「分享」→ Scriptable 并导入。运行 Rally，点「记一场」即可使用。其他文件不用导入。
 4. 可选：在桌面添加小号或中号 Scriptable 小组件。长按编辑，将脚本选为 Rally，点击操作选 Run Script。
 
 ## 更新
