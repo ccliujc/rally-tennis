@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.1.3",
-  "notes": "顶部切换改为分段按钮。当前页面黑底白字，另一页浅灰底深色字，四个球场主题保持一致。",
-  "proof": "7badf0ecc2b110c3e2deb600b2dab15dbaaee50e4886d8165dd122a500c02cd398fbdce888957005709c00387cd48cd4f27fb845703507418a32b6cad0a86a07",
-  "signature": "6c058e8651cbd8e26b732292c6a076100ce940c48b7c43c9f400cdaa3826eed707f1f29a8a77678d7e432944abf0cb19e1764692038eb4ef91ea20d7ef6b1c02"
+  "version": "1.2.0",
+  "notes": "新增上课和自定义打球类型，支持排序、改名、隐藏、颜色及费用分类。年度详情增加类型分布和单打、双打胜率。旧比赛可补填形式。",
+  "proof": "257f87b935a9a636b5fe4df9029bd66e6411d9b56ac30fd3f52551db60b37a5460b415861fcefc21598cd6ac080876d4852eb364c9251097aa1d4da532dfe001",
+  "signature": "3ab1623eecfd784d29188ca48a64c7b20c746e57d74884759a6651bfbced89246ba9900e6e6b6def9471b466ab322fdb010912e6733d983017ace80495124402"
 }
