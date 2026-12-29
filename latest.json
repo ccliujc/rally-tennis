@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.5.1",
-  "notes": "设置里的桌面小组件参数默认收起，点标题即可展开。",
-  "proof": "7d451fea41d9853cdb009d2ce97aec87e8a0207d189942b9bf758ae8ca9e315decbbb2ede29629ca73aa25f3d00afd236f1a1569bdd778d69ad0739a51017801",
-  "signature": "5d8e00774a0e9bead158e2b417b1a5d1b89d8d685deb92270bde9cbb0811634ca773b7c0c232df059427ec5df570be72ea0172c56ddd17ae8d7069309f57aa0f"
+  "version": "1.5.2",
+  "notes": "新增和编辑球拍、穿线记录时，可选择常见品牌或手动输入。品牌可留空。",
+  "proof": "a594fd0664f1f086e5c757fc3d3305b1367da9dd56ba05be5521a4d84d852766eca6a85eaeda252229de17aa0d4813c7d7d499e3b4d066a52603bde25268d80d",
+  "signature": "a14b99afbf12c2734c1ead479c9b0b6af7f1169b8c8784c66889e08032992543c69fb4f7832680210c3098eac4e8735479763b2df1e4a52764ac62856123110c"
 }
