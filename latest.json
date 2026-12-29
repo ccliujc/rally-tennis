@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.6.2",
-  "notes": "桌面小组件的下次刷新请求间隔由 15 分钟缩短为 5 分钟。具体刷新时间由 iOS 决定。",
-  "proof": "c2728e7c5fb7c0f6bbbe4287de2b6f24b2841d5b6822c7de583555558babcee91b190dc28cd5b2d82d09f53c2a22fe6f157c391e35ddd83614ff0a4ef437580e",
-  "signature": "998a1a210d5e101a7f83ceeef3ac24e498c330cb7f1e26b99721fa04a8c0259cac8ce4741db0a3a6ad0272b0efc2532730081ff8758d16006e516bbd917d390a"
+  "version": "1.6.3",
+  "notes": "桌面小组件右上角新增 ↻，轻点即可刷新。需要支持交互控件的 Scriptable，旧版会保留定时刷新。",
+  "proof": "a6d07ce37e40f764b66d705d6ee441c8723a2f26738826e081df055ad5e0d01ad3ac02707f6a338c15d8eec9fb91835d1a7054402d47ac936d5b23315957eb06",
+  "signature": "e32e2b0d2400bec3abe5ee5d66b1f4ce6489017aae57385433c4f4b455939f44bef5f5d0b1d4e9060d75c95b1cb537f6205943a9b46853a4e683bde0674d0d0a"
 }
