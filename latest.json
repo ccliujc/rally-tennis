@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.6.3",
-  "notes": "桌面小组件右上角新增 ↻，轻点即可刷新。需要支持交互控件的 Scriptable，旧版会保留定时刷新。",
-  "proof": "a6d07ce37e40f764b66d705d6ee441c8723a2f26738826e081df055ad5e0d01ad3ac02707f6a338c15d8eec9fb91835d1a7054402d47ac936d5b23315957eb06",
-  "signature": "e32e2b0d2400bec3abe5ee5d66b1f4ce6489017aae57385433c4f4b455939f44bef5f5d0b1d4e9060d75c95b1cb537f6205943a9b46853a4e683bde0674d0d0a"
+  "version": "1.6.4",
+  "notes": "刷新按钮改为透明背景、白色箭头和深色细描边，提高蓝色球场上的对比度。",
+  "proof": "e1e3a6154176d38f2aef197d2b4d36392e8d851ac0a34325d73bc81c1e3e3fdbf9d22db1a5117beabe718df1969e0099d246dc0f3a4f84f23dac7194cf96740c",
+  "signature": "f9a34777fd3b6dbd883891937e6a89de8361b7cc54f7ba9134d6579e5ce486011d89410515029c0678953e7b490141f968e39d75d158955b6d75005965a6ba07"
 }
