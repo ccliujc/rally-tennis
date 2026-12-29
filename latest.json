@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.2.0",
-  "notes": "新增上课和自定义打球类型，支持排序、改名、隐藏、颜色及费用分类。年度详情增加类型分布和单打、双打胜率。旧比赛可补填形式。",
-  "proof": "257f87b935a9a636b5fe4df9029bd66e6411d9b56ac30fd3f52551db60b37a5460b415861fcefc21598cd6ac080876d4852eb364c9251097aa1d4da532dfe001",
-  "signature": "3ab1623eecfd784d29188ca48a64c7b20c746e57d74884759a6651bfbced89246ba9900e6e6b6def9471b466ab322fdb010912e6733d983017ace80495124402"
+  "version": "1.3.0",
+  "notes": "新增年度场次目标、最近八周打球情况和自动计算的里程碑，支持补录、改期与跨年统计。",
+  "proof": "ca8bd0bea8c54d573b3285aaf7dec881fb8dbaeed31d8ad5bfd1faf6e39d766e31189b8126dfb908ccb58a452ba5e94f782fc7eefc5465571625364700f7a80d",
+  "signature": "62f6308f7eac017d9f622f36345b3a5df4c9f6a87d01ecab01fa7520b95154e8c8b500a1bf27a6c250771ea9d072e4898a99d9518a8d7e2b61910c4550220000"
 }
