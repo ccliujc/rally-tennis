@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.6.0",
-  "notes": "球拍穿线小组件改为清晰的分行布局，小号和中号均可显示三支球拍。到「我的球拍」→「球拍小组件」预览、选择球拍和排序，可设置换线天数，提前三天标橙。",
-  "proof": "c3f02005055f5c4f05f000f5c11eb4a66eec1a1a8eed9ad6717bdbfbe366f8801237d52acd54902e9ebd4c694855306194394688b0a5acebf6517b7761efa100",
-  "signature": "565ff228b50697b1736c9a0ac87b5ed8cf7176c07c16aba038fa2de46827c7dfdf7c93d80112e4f5d9465a9c880d52db4a3f9d292bf344829167472496236204"
+  "version": "1.6.1",
+  "notes": "Rally 正式更名为 Tennote · 网球手记。原有记录、主题和桌面组件设置保留，更新后继续打开原脚本即可。",
+  "proof": "3921553266d8f3f68040cd2bf37a4693a8dcbbf2ee948812f2ec595d3bc4d285a084610dc4f240294ff7cab23419ab4ccbc1bd41cde9a65da24d9bce34b47609",
+  "signature": "3e7bd87bdffc96a4236341d16459e0aa9bd8ffd664f37c1d2fb60cd105a364722231574cd6fcb48f005a36246442de9bb9adca8b1a3a494d767f898f7e520605"
 }

@@ -1,13 +1,15 @@
-# 挥拍手记 · Rally
+# Tennote · 网球手记
 
 记录畅打、约球、比赛、上课和自定义活动，查看年度场次、时长、胜负和开销。点顶部「网球账本」查看个人花费。在「···」里可以换球场主题、导出备份和检查更新。
+
+已安装旧版 Rally（挥拍手记）？在「···」里点「检查更新」，关闭后再打开即可。原脚本名称和桌面绑定保持不变，无需重复导入。
 
 ## iPhone 安装
 
 1. 安装 [Scriptable](https://apps.apple.com/app/id1405459188)。
-2. 在 Safari 中[下载 ZIP 安装包](https://github.com/ccliujc/rally-tennis/archive/refs/heads/main.zip)，到「文件」的下载目录轻点 ZIP 解压，打开 `rally-tennis-main` 文件夹。也可以尝试[直接下载脚本](https://github.com/ccliujc/rally-tennis/raw/refs/heads/main/Rally.scriptable)。
-3. 只需长按 `Rally.scriptable`，点「分享」→ Scriptable 并导入。运行 Rally，点「记一场」即可使用。其他文件不用导入。
-4. 在桌面添加小号或中号 Scriptable 小组件。长按编辑，将脚本选为 Rally，点击操作选 Run Script。
+2. 在 Safari 中[下载 ZIP 安装包](https://github.com/ccliujc/rally-tennis/archive/refs/heads/main.zip)，到「文件」的下载目录轻点 ZIP 解压，打开 `rally-tennis-main` 文件夹。也可以尝试[直接下载脚本](https://github.com/ccliujc/rally-tennis/raw/refs/heads/main/Tennote.scriptable)。
+3. 只需长按 `Tennote.scriptable`，点「分享」→ Scriptable 并导入。运行 Tennote，点「记一场」即可使用。其他文件不用导入。
+4. 在桌面添加小号或中号 Scriptable 小组件。长按编辑，将脚本选为 Tennote，点击操作选 Run Script。
 
 ## 打球和记账
 
@@ -58,7 +60,7 @@
 
 ## 数据与隐私
 
-打球记录、网球账本和主题保存在本机 Scriptable。检查更新不上传记录。GitHub 会收到正常下载请求，包括 IP 地址。不同手机各自记账，同一手机上的多个 Rally 版本共用一份记录。
+打球记录、网球账本和主题保存在本机 Scriptable。检查更新不上传记录。GitHub 会收到正常下载请求，包括 IP 地址。不同手机各自记账，同一手机上的多个 Tennote 版本共用一份记录。
 
 在「···」导出所有年份的备份，一份 JSON 包含球局、消费、类型、目标和球拍设置。换机或删除 Scriptable 前请另存到安全的位置。导入时按编号补充记录，重复项保留本机版本。含单独消费的备份请使用 1.1.0 或以上版本导入。
 
