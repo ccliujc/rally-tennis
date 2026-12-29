@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.4.0",
-  "notes": "按球拍分别记录穿线日期、球线和磅数。金额选填，穿线与账本同步，平时记球不用选拍。",
-  "proof": "95dba5a3e4998ed2a95ae674c06416ad6af21a9694b9875c0fd3ed2ea2091033664e9d3d6efacf80a063c771e8ca1aa74fd3818f4f41d64ac9c07081e4837300",
-  "signature": "b20c0cf32b083aa934a07d87c67a9955e08490ad5df61dca790c3d74bb0d39456a2cd469a5ceab7a1898630e272c24ed3574d60165d3203c488a99f08b533e05"
+  "version": "1.5.0",
+  "notes": "新增上课、自定义打球类型和单打、双打胜率。年度详情可看连续周数、目标和里程碑。设置里可分球拍记穿线，金额选填。桌面参数支持 goal、match、racket。可从旧版直接更新，建议先导出备份。",
+  "proof": "7b14c3e7588b36853303f35d871dac2f273d93913070fafe3a13f72968001661b6a8d0230028eeedad76dfe8ae363e937334fbd7a06b9850ec98b7c80355c907",
+  "signature": "8ffb475391eda2c1dd393685b723c1a511f26e1bfe4086f43f41ff67e7222dedc171cb5ce7448e857205ecdcc55de9bd60f52f7cfebeb670582903d064bffb07"
 }
