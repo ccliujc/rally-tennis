@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.1.1",
-  "notes": "网球账本打开就能看明细，向下翻时「记一笔」仍在上方。点球场图右下角的「消费统计」看趋势、分类和均价。记账时优先显示最近用过的分类，AA 人数和备注按需展开。",
-  "proof": "81abaaac2895e64aa7e028c9698dfd6afe8a57553236f12e42322021786b1fc57f053aa748e64cd5083ea0f717c1aba455eb7e7fdde042a8afb77aabd92e170f",
-  "signature": "8ae0e8cc5c4ba280cc21ca2d92e25449d06c722444f4584f4889969ce6617a35c0a6db65aea46b0f0a6ee1b944eaf226072a035a9fa2229d2863115a2c47670f"
+  "version": "1.1.2",
+  "notes": "修复「记一笔」被键盘遮挡的问题。打开时先显示完整表单，点金额再输入。输入金额、AA 人数或备注时，弹窗跟随键盘上移，可点「收起键盘」继续填写。",
+  "proof": "f2cc681de36be5c12d2946d65eeb0d02d61af69ad2c93263ef66a450452e092d40a63f81cc080068c92d5aa11ff018a8fbe6373aeeb187c0567ccf0566aa8800",
+  "signature": "a83bcc96daf3b7425df5d267a748624c73da2bf8d0f2e52394b91feab00ac6f9e7e2f7119b3f3c70420b5e8a1351be84a203cd96fbb259b5a607ee49ab62c200"
 }
