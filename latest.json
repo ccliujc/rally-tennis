@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.1.2",
-  "notes": "修复「记一笔」被键盘遮挡的问题。打开时先显示完整表单，点金额再输入。输入金额、AA 人数或备注时，弹窗跟随键盘上移，可点「收起键盘」继续填写。",
-  "proof": "f2cc681de36be5c12d2946d65eeb0d02d61af69ad2c93263ef66a450452e092d40a63f81cc080068c92d5aa11ff018a8fbe6373aeeb187c0567ccf0566aa8800",
-  "signature": "a83bcc96daf3b7425df5d267a748624c73da2bf8d0f2e52394b91feab00ac6f9e7e2f7119b3f3c70420b5e8a1351be84a203cd96fbb259b5a607ee49ab62c200"
+  "version": "1.1.3",
+  "notes": "顶部切换改为分段按钮。当前页面黑底白字，另一页浅灰底深色字，四个球场主题保持一致。",
+  "proof": "7badf0ecc2b110c3e2deb600b2dab15dbaaee50e4886d8165dd122a500c02cd398fbdce888957005709c00387cd48cd4f27fb845703507418a32b6cad0a86a07",
+  "signature": "6c058e8651cbd8e26b732292c6a076100ce940c48b7c43c9f400cdaa3826eed707f1f29a8a77678d7e432944abf0cb19e1764692038eb4ef91ea20d7ef6b1c02"
 }
