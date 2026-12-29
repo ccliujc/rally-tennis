@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.6.1",
-  "notes": "Rally 正式更名为 Tennote · 网球手记。原有记录、主题和桌面组件设置保留，更新后继续打开原脚本即可。",
-  "proof": "3921553266d8f3f68040cd2bf37a4693a8dcbbf2ee948812f2ec595d3bc4d285a084610dc4f240294ff7cab23419ab4ccbc1bd41cde9a65da24d9bce34b47609",
-  "signature": "3e7bd87bdffc96a4236341d16459e0aa9bd8ffd664f37c1d2fb60cd105a364722231574cd6fcb48f005a36246442de9bb9adca8b1a3a494d767f898f7e520605"
+  "version": "1.6.2",
+  "notes": "桌面小组件的下次刷新请求间隔由 15 分钟缩短为 5 分钟。具体刷新时间由 iOS 决定。",
+  "proof": "c2728e7c5fb7c0f6bbbe4287de2b6f24b2841d5b6822c7de583555558babcee91b190dc28cd5b2d82d09f53c2a22fe6f157c391e35ddd83614ff0a4ef437580e",
+  "signature": "998a1a210d5e101a7f83ceeef3ac24e498c330cb7f1e26b99721fa04a8c0259cac8ce4741db0a3a6ad0272b0efc2532730081ff8758d16006e516bbd917d390a"
 }
