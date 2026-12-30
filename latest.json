@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.6.4",
-  "notes": "刷新按钮改为透明背景、白色箭头和深色细描边，提高蓝色球场上的对比度。",
-  "proof": "e1e3a6154176d38f2aef197d2b4d36392e8d851ac0a34325d73bc81c1e3e3fdbf9d22db1a5117beabe718df1969e0099d246dc0f3a4f84f23dac7194cf96740c",
-  "signature": "f9a34777fd3b6dbd883891937e6a89de8361b7cc54f7ba9134d6579e5ce486011d89410515029c0678953e7b490141f968e39d75d158955b6d75005965a6ba07"
+  "version": "1.6.5",
+  "notes": "手动刷新桌面小组件成功后，右上角箭头变为对勾。30 秒后请求系统恢复箭头，实际恢复时间由 iOS 决定。显示对勾时仍可再次刷新。",
+  "proof": "c18a10747008e8378e99c69d7247ec99d9ce61f4936aff2b791479a9daac7167821ba2d2b7f896cc420de5e94e63351a300744c06515b7ef89553e1fdbc96a04",
+  "signature": "0d69f5c14097f7e538decf846342150cb5987c2a5df1f98a63e5cb7c0799c82b60a2d7511bc92b7589724acf469773aa31e37744fb8cdbbcfc8a32a2f582d90a"
 }
